@@ -1,0 +1,22 @@
+# Claude Code Eğitimi 101: bölüm başlangıç dosyaları
+
+Bu depo, YouTube'daki **Claude Code Eğitimi 101** kursunun yetişme noktalarıdır. Kursta tek bir proje (harcama defteri, `ev-butcesi`) bölüm bölüm büyür. Bir bölüme ortadan başlamak istersen, o bölümün başlangıç dosyasını indir: klasör tam o bölümün başladığı hâldedir.
+
+## Nasıl kullanılır?
+
+1. Claude Code'u hiç kurmadıysan önce 1. bölümü izle.
+2. Aşağıdaki tablodan bölümünün başlangıç dosyasını indir (ZIP).
+3. ZIP'i aç. İçindeki `ev-butcesi` klasörünü istediğin yere taşı.
+4. Klasörü Claude Code'da aç ve bölüme devam et.
+
+| Bölüm | Başlangıç dosyası | Ne hazır? |
+| --- | --- | --- |
+| 4. bölüm | [bolum-03.zip](https://github.com/vbgurcan/claude-code-101/archive/refs/tags/bolum-03.zip) | İskelet kurulu: amaç dosyası ve CLAUDE.md dolu, izinler ve `ozel/` okuma yasağı hazır; ihtiyaç ve risk dosyaları boş |
+
+Etiket adı (`bolum-03`) bir önceki bölümün bittiği yerdir.
+
+## Bilmen gerekenler
+
+- `girdiler/` ve `ozel/` klasörleri bilerek boş. Kendi belgelerini oraya sen koyarsın; bu depoya hiçbir kişisel belge girmez.
+- İskeletin boş şablonu ayrı depoda: [claude-code-iskelet](https://github.com/vbgurcan/claude-code-iskelet).
+- Lisans: MIT (`ev-butcesi/LICENSE`).
