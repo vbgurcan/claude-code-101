@@ -12,6 +12,7 @@ Bu depo, YouTube'daki **Claude Code Eğitimi 101** kursunun yetişme noktalarıd
 | Bölüm | Başlangıç dosyası | Ne hazır? |
 | --- | --- | --- |
 | 4. bölüm | [bolum-03.zip](https://github.com/vbgurcan/claude-code-101/archive/refs/tags/bolum-03.zip) | İskelet kurulu: amaç dosyası ve CLAUDE.md dolu, izinler ve `ozel/` okuma yasağı hazır; ihtiyaç ve risk dosyaları boş |
+| 5. bölüm | [bolum-04.zip](https://github.com/vbgurcan/claude-code-101/archive/refs/tags/bolum-04.zip) | İhtiyaçlar ve riskler yazılı: 29 ihtiyaç kabul kriteriyle, 35 risk kararıyla (çöz, kabul et, ertele); düzenli gider talebi bekliyor; yapı dosyası boş |
 
 Etiket adı (`bolum-03`) bir önceki bölümün bittiği yerdir.
 

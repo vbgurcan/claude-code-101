@@ -15,6 +15,7 @@ Defterler kişiler arasında paylaşılmaz; ortak bir defter yoktur.
 - Telefonda çalışan bir harcama defteri uygulaması
 - Gelir ve gider kaydı: elle giriş, fiş fotoğrafından, fatura PDF'inden
 - Ay sonu görünümü: paranın nereye gittiği
+- Geliştirme için, bilgisayarda çalışan bir belge kapatma aracı (I-027)
 
 ## Ne YAPMIYORUZ?
 - Banka hesabı bağlama
@@ -22,6 +23,17 @@ Defterler kişiler arasında paylaşılmaz; ortak bir defter yoktur.
 - Yatırım takibi
 - Kripto para
 - Yatırım tavsiyesi
+- Sunucu işletmek; kullanıcıların kayıtlarını ya da anahtarlarını bizim tarafımızda tutmak
+- Ortak defter, defter paylaşımı, cihazlar arası eşitleme
+- Fiş fotoğrafını ya da fatura PDF'ini saklamak
+- Kişisel bilgileri kapatılmamış bir belgeyi dış servise göndermek
+- Ücretli belge okuma; uygulamanın kullanıcıya anahtar sağlaması
+- Kullanıcı onayı olmadan otomatik kayıt oluşturmak
+- Bir fişin kalemlerini ayrı kategorilere bölmek
+- Gelir belgelerini okumak
+- Excel'de ya da başka bir programda açılabilen dışa aktarma veya rapor
+- Anahtarı yedek dosyasına koymak
+- Otomatik bulut yedeği
 
 ## Başarı nasıl görünür?
 Ay sonunda paramın nereye gittiğini telefonumdan görebiliyorum.
