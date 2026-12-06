@@ -31,10 +31,11 @@ Durum: Kullanıcı tarafından onaylandı (2026-12-06).
 | --- | --- | --- | --- |
 | I-013 | Her kullanıcı kendi anahtarını girer. | Anahtar girilebilir, değiştirilebilir ve silinebilir. Anahtar telefonda saklanır; telefondan yalnızca I-018'deki gibi belge okuma servisine, kimlik doğrulama için gönderilir. | Yüksek |
 | I-014 | Belge okuma bir servisin ücretsiz kullanım hakkıyla çalışır. | Belge okumayı açmak için ücretli bir plan ya da ödeme bilgisi gerekmez. | Yüksek |
-| I-015 | Belge okuma yalnızca internet ve anahtar varken açıktır; açık değilse nedeni yazar. | Dört durumun her birinde ayrı bir neden yazılır: internet yok, anahtar girilmemiş, anahtar geçersiz, ücretsiz kullanım hakkı bitmiş. Bu durumların her birinde elle kayıt çalışmaya devam eder. | Yüksek |
-| I-016 | Belgenin nereye gönderildiği ilk kullanımda söylenir. | İlk belge gönderilmeden önce belgenin gönderileceği servisin adı gösterilir. Bu gösterilmeden hiçbir belge gönderilmez. Sonraki okumalarda tekrar gösterilmez. | Yüksek |
+| I-015 | Belge okuma yalnızca internet ve anahtar varken açıktır; açık değilse nedeni yazar. | Dört durumun her birinde ayrı bir neden yazılır: internet yok, anahtar girilmemiş, anahtar geçersiz, ücretsiz kullanım hakkı bitmiş. Bu durumların her birinde elle kayıt çalışmaya devam eder. Servis geçici olarak yoğunsa ayrıca "Servis şu an yoğun, biraz sonra tekrar dene." uyarısı yazılır. Servis anahtar için telefonla doğrulama isterse "anahtar geçersiz" nedeninin yanında anahtar kılavuzuna yönlendirilir. | Yüksek |
+| I-016 | Belgenin nereye gönderildiği ilk kullanımda söylenir. | İlk belge gönderilmeden önce belgenin gönderileceği servisin adı ve koşullarının kısa bir özeti gösterilir. Bu gösterilmeden hiçbir belge gönderilmez. Sonraki okumalarda tekrar gösterilmez. | Yüksek |
 | I-028 | Kişisel bilgiler, belge gönderilmeden önce telefonda kapatılır. | Fiş fotoğrafında ve fatura PDF'inde şu bilgiler belge okuma servisine gönderilmeden önce telefonda kapatılır: TC kimlik numarası, kart numarası, IBAN, kullanıcının adı ve adresi. Sahte verilerle hazırlanmış 10 belgelik deneme setinde (5 fotoğraf, 5 PDF; her belgede bu beş bilginin hepsi var) gönderilen kopyada bu değerlerin hiçbiri ne görüntüde ne metin olarak okunabilir. Belgenin kapatılmamış hali telefondan dışarı gönderilmez. Kapatma tamamlanamazsa belge gönderilmez ve nedeni yazılır; elle kayıt çalışmaya devam eder. Kullanıcının adı ya da adresi defterde girilmemişse kapatma tamamlanamamış sayılır; belge gönderilmez ve nedeni yazılır. Tarih, toplam tutar, kalemler ve satıcı adı kapatılmaz; deneme setinde bu alanlar öneri ekranına gelir. Kullanıcı adını ve adresini deftere kendisi girer; bu bilgiler yalnızca telefonda durur ve yedek dosyasına girmez. | Yüksek |
 | I-029 | Kapatılmış kopya, gönderilmeden önce kullanıcıya gösterilir. | Her belgede kapatılmış kopya ekranda gösterilir. Kullanıcı "gönder" demeden belge gönderilmez. "Vazgeç" seçilirse belge gönderilmez, kayıt oluşmaz, elle kayıt çalışmaya devam eder. I-007'deki 15 saniyeye kullanıcının bu ekranda beklediği süre dahil edilmez. | Yüksek |
+| I-030 | Uzun ya da büyük belge işlenmez. | 2 sayfadan uzun bir PDF ya da 10 MB'tan büyük bir dosya seçilirse belge işlenmez ve hiçbir yere gönderilmez; nedeni sade Türkçe yazılır. Elle kayıt çalışmaya devam eder. | Orta |
 
 ## İnternetsiz çalışma ve verinin yeri
 
@@ -57,7 +58,7 @@ Durum: Kullanıcı tarafından onaylandı (2026-12-06).
 | No | İhtiyaç | Kabul kriteri | Öncelik |
 | --- | --- | --- | --- |
 | I-023 | Kayıtlar dosyaya yedeklenir. | Bütün kayıtlar (kalemler dahil) ve kategoriler tek bir dosyaya yazılır. Dosyada anahtar, kullanıcının adı ve adresi bulunmaz. Dosya yalnızca yedek olarak kullanılır; başka bir programda açılabilmesi gerekmez. | Yüksek |
-| I-024 | Yedekten geri yükleme yapılır ve mevcut kayıtların yerini alır. | Geri yüklemeden önce "telefondaki kayıtlar silinecek, emin misin?" diye sorulur. Onaylanırsa geri yükleme sonrasında kayıt sayısı, kategoriler ve ay toplamları yedeğin alındığı andakiyle aynıdır. Telefondaki anahtar korunur. Bozuk ya da yanlış bir dosya seçilirse telefondaki kayıtlar hiç değişmez. | Yüksek |
+| I-024 | Yedekten geri yükleme yapılır ve mevcut kayıtların yerini alır. | Geri yüklemeden önce "telefondaki kayıtlar silinecek, emin misin?" diye sorulur. Onaylanırsa geri yükleme sonrasında kayıt sayısı, kategoriler ve ay toplamları yedeğin alındığı andakiyle aynıdır. Telefondaki anahtar, kullanıcının adı ve adresi korunur. Bozuk ya da yanlış bir dosya seçilirse telefondaki kayıtlar hiç değişmez. | Yüksek |
 
 ## Geliştirme aracı (bilgisayarda; uygulamanın parçası değil)
 
@@ -70,7 +71,6 @@ Durum: Kullanıcı tarafından onaylandı (2026-12-06).
 - Kayıt listesinde arama ve süzme (tarih, kategori, tutar). Kullanıcı kararıyla şimdilik eklenmedi.
 - Defter açılırken kilit (PIN ya da parmak izi). Kullanıcı kararıyla şimdilik eklenmedi.
 - Uzun süredir yedek alınmadıysa hatırlatma. Kullanıcı kararıyla şimdilik eklenmedi.
-- I-024: Aynı telefonda geri yükleme yapılırsa telefondaki ad ve adres korunur mu? (Anahtar için "korunur" kararı var; ad ve adres için henüz cevaplanmadı.)
 
 ## Değişiklik talepleri
 > Kapsam onaylandıktan sonra gelen her yeni istek buraya yazılır ve aynı adımlardan geçer:
@@ -84,3 +84,7 @@ Durum: Kullanıcı tarafından onaylandı (2026-12-06).
 | 2026-12-06 | I-028: ad ya da adres girilmemişse kapatma tamamlanamamış sayılsın. | Kullanıcı; R-011 kararı. | onaylandı |
 | 2026-12-06 | I-006: belgeden gelen kayıtta kategori de öneri olarak gelsin. | Kullanıcı; R-024 kararı. | onaylandı |
 | 2026-12-06 | I-013: anahtarın telefonda saklandığı ve yalnızca belge okuma servisine kimlik doğrulama için gönderildiği yazılsın. | Kullanıcı; I-018 değişikliğinden sonra dokuman-bekcisi'nin bulduğu tutarsızlık (I-013 ile I-018). | onaylandı |
+| 2026-12-06 | I-024: aynı telefonda geri yüklemede kullanıcının adı ve adresi de korunsun (açık sorudan kabul kriterine taşındı). | Kullanıcı; 3. adım soruları, R-011 (K-0004). | onaylandı |
+| 2026-12-06 | Yeni I-030: 2 sayfadan uzun PDF ya da 10 MB'tan büyük dosya işlenmesin, gönderilmesin, nedeni yazılsın. | Kullanıcı; 3. adım soruları, R-006 (K-0010). | onaylandı |
+| 2026-12-06 | I-016: servisin adının yanında koşullarının kısa bir özeti de gösterilsin. | Kullanıcı; tutarlılık denetçisinin bulgusu üzerine Claude'un önerisi (K-0002). | onaylandı |
+| 2026-12-06 | I-015: servis yoğunken "Servis şu an yoğun" uyarısı yazılsın; telefonla doğrulama hatasında anahtar kılavuzuna yönlendirilsin. | Kullanıcı; tutarlılık denetçisinin bulgusu üzerine Claude'un önerisi (K-0003, R-031). | onaylandı |

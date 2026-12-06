@@ -26,7 +26,7 @@ Defterler kişiler arasında paylaşılmaz; ortak bir defter yoktur.
 - Sunucu işletmek; kullanıcıların kayıtlarını ya da anahtarlarını bizim tarafımızda tutmak
 - Ortak defter, defter paylaşımı, cihazlar arası eşitleme
 - Fiş fotoğrafını ya da fatura PDF'ini saklamak
-- Kişisel bilgileri kapatılmamış bir belgeyi dış servise göndermek
+- Kişisel bilgileri (I-028'deki beş bilgi) kapatılmamış bir belgeyi dış servise göndermek
 - Ücretli belge okuma; uygulamanın kullanıcıya anahtar sağlaması
 - Kullanıcı onayı olmadan otomatik kayıt oluşturmak
 - Bir fişin kalemlerini ayrı kategorilere bölmek
